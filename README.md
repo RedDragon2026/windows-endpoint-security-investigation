@@ -22,7 +22,16 @@ Norton Security History records that `MsMpEng.exe` was prevented from accessing 
 The service association, expected path, valid signature and launch protection support the authenticity of the Defender executable. A benign interaction between security products during scanning is plausible, but the exact credential-access operation has not been verified. Norton history reports a block, but the full event details are unavailable. No credential theft or compromise is established by the available evidence.
 
 ## Evidence
-Ten sanitized screenshots are prepared; image upload is pending.
+- [Norton Security History — relevant events](evidence/00-norton-security-history.png)
+- [Process enumeration](evidence/05-process-enumeration.png)
+- [Configuration event excerpt](evidence/08-configuration-event.png)
+- [Service launch protection](evidence/01-service-protection-integrity.png)
+- [Digital signature](evidence/02-digital-signature.png)
+- [Service association](evidence/03-service-association.png)
+- [Antivirus operating mode](evidence/04-antivirus-operating-mode.png)
+- [Defender protection status](evidence/06-protection-firewall.png)
+- [Pending system repair](evidence/07-pending-system-repair.png)
+- [Firewall profiles](evidence/09-firewall-profiles.png)
 
 ## Investigation workflow
 ```mermaid
